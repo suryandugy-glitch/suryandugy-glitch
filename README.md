@@ -12,7 +12,7 @@
 </a>
 
 <p>
-  <a href="https://suryandugy-glitchgithubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=764ABA" /></a>
+  <a href="https://suryandugy-glitchgithubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=764ABA" alt="Portfolio" /></a>
 </p>
 
 </div>
@@ -26,31 +26,34 @@ I'm Suryandu Ganguly, a developer who enjoys turning ideas into working software
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| Cellar | Checks CSV exports for changes that break downstream imports. | [Demo](https://cellar-csv.vercel.app) ? [Source](https://github.com/suryandugy-glitch/Cellar) |
-| <img src="https://raw.githubusercontent.com/suryandugy-glitch/buildclinic/main/public/cellar-logo.png" width="24" alt=""> BuildClinic by Cellar | Diagnoses common build failures directly in the browser. | [Live app](https://buildclinic.vercel.app) ? [Source](https://github.com/suryandugy-glitch/buildclinic) |
-| <img src="https://raw.githubusercontent.com/suryandugy-glitch/dsa-visualizer/main/public/cellar-logo.png" width="24" alt=""> DSA Visualizer by Cellar | Animates sorting, searching, and basic data structures. | [Live app](https://suryandugy-glitch.github.io/dsa-visualizer/) ? [Source](https://github.com/suryandugy-glitch/dsa-visualizer) |
-| <img src="https://raw.githubusercontent.com/suryandugy-glitch/ClauseCraft/main/frontend/public/cellar-logo.png" width="24" alt=""> ClauseCraft by Cellar | Reviews PDF clauses and exports a report with keyword flags. | [Live app](https://cellar-clausecraft.onrender.com/) ? [Source](https://github.com/suryandugy-glitch/ClauseCraft) |
-| <img src="https://raw.githubusercontent.com/suryandugy-glitch/Debate-Arena/main/cellar-logo.png" width="24" alt=""> Debate Arena | Practice debating with an AI opponent using your own Groq key. | [Live app](https://suryandugy-glitch.github.io/Debate-Arena/) ? [Source](https://github.com/suryandugy-glitch/Debate-Arena) |
+| **Cellar Studio** | Checks CSV exports for changes that break downstream imports before you ship. | [Demo](https://cellar-csv.vercel.app) · [Source](https://github.com/suryandugy-glitch/Cellar-Studio) |
+| **Cellar Relay** | Offline-first draft recovery, idempotent queue, AES-GCM vault, QR transfer capsules, Background Sync, and Android/PC bundles. Zero dependencies. | [Live app](https://cellar-csv.vercel.app/relay-app.html) · [Source](https://github.com/suryandugy-glitch/Cellar-Relay) |
+| **AgentLedger** | Transactional security runtime for AI agents with signed passports, policy enforcement, and tamper-evident audit ledger. | [Source](https://github.com/suryandugy-glitch/AgentLedger) |
+| **OmniDesk AI** | Unified AI-powered business bot platform combining Sales, Support & Customer Care with real-time sentiment analysis. | [Source](https://github.com/suryandugy-glitch/omniDesk-ai) |
+| <img src="https://raw.githubusercontent.com/suryandugy-glitch/buildclinic/main/public/cellar-logo.png" width="24" alt=""> BuildClinic by Cellar | Diagnoses common build failures directly in the browser. | [Live app](https://buildclinic.vercel.app) · [Source](https://github.com/suryandugy-glitch/buildclinic) |
+| <img src="https://raw.githubusercontent.com/suryandugy-glitch/dsa-visualizer/main/public/cellar-logo.png" width="24" alt=""> DSA Visualizer by Cellar | Animates sorting, searching, and basic data structures. | [Live app](https://suryandugy-glitch.github.io/dsa-visualizer/) · [Source](https://github.com/suryandugy-glitch/dsa-visualizer) |
+| <img src="https://raw.githubusercontent.com/suryandugy-glitch/ClauseCraft/main/frontend/public/cellar-logo.png" width="24" alt=""> ClauseCraft by Cellar | Reviews PDF clauses and exports a report with keyword flags. | [Live app](https://cellar-clausecraft.onrender.com/) · [Source](https://github.com/suryandugy-glitch/ClauseCraft) |
+| <img src="https://raw.githubusercontent.com/suryandugy-glitch/Debate-Arena/main/cellar-logo.png" width="24" alt=""> Debate Arena | Practice debating with an AI opponent using your own Groq key. | [Live app](https://suryandugy-glitch.github.io/Debate-Arena/) · [Source](https://github.com/suryandugy-glitch/Debate-Arena) |
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,java,html,css,git,docker,mongodb,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,java,html,css,git,docker,mongodb,mysql&theme=dark" alt="Tech stack icons" />
 </p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=suryandugy-glitch&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=f093fb&icon_color=764ba2&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryandugy-glitch&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=f093fb&text_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=suryandugy-glitch&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=f093fb&icon_color=764ba2&text_color=c9d1d9" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryandugy-glitch&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=f093fb&text_color=c9d1d9" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=suryandugy-glitch&theme=radical&hide_border=true&background=0D1117&stroke=764ba2&ring=f093fb&fire=f093fb&currStreakLabel=f093fb" />
+  <img src="https://streak-stats.demolab.com/?user=suryandugy-glitch&theme=radical&hide_border=true&background=0D1117&stroke=764ba2&ring=f093fb&fire=f093fb&currStreakLabel=f093fb" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suryandugy-glitch&theme=react-dark&bg_color=0d1117&color=f093fb&line=764ba2&point=ffffff&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suryandugy-glitch&theme=react-dark&bg_color=0d1117&color=f093fb&line=764ba2&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
 <!-- Snake animation — only shows once the workflow below has run successfully -->
@@ -59,7 +62,7 @@ I'm Suryandu Ganguly, a developer who enjoys turning ideas into working software
 </p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=suryandugy-glitch&style=for-the-badge&color=764ba2&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=suryandugy-glitch&style=for-the-badge&color=764ba2&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f093fb,50:764ba2,100:667eea&height=150&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f093fb,50:764ba2,100:667eea&height=150&section=footer" alt="footer" />
